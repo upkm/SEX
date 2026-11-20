@@ -3,7 +3,7 @@
 路径匹配: 127.0.0.1:9999/hgdj
 *************************************/
 
-const BASE_URL = 'https://f607m.h2na6qa39.cc';
+const BASE_URL = 'https://1bb4a2.ipycpknh.cc';
 const UA = 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15';
 
 const _IMG_KEY = "f5d965df75336270";
